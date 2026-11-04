@@ -1,0 +1,52 @@
+[
+  {
+    "student_id": 1001,
+    "first_name": "Alikhan",
+    "last_name": "Zhaksylykov",
+    "birth_date": "2003-01-24",
+    "phone": "+7 753 328 27 23",
+    "email": "alikhan.zhaksylykov@student.university.edu",
+    "group_id": 1,
+    "active": true
+  },
+  {
+    "student_id": 1002,
+    "first_name": "Dinara",
+    "last_name": "Sultanova",
+    "birth_date": "2003-10-14",
+    "phone": "+7 700 195 37 39",
+    "email": "dinara.sultanova@student.university.edu",
+    "group_id": 1,
+    "active": true
+  },
+  {
+    "student_id": 1003,
+    "first_name": "Ayan",
+    "last_name": "Mukhametov",
+    "birth_date": "2003-09-07",
+    "phone": "+7 773 559 85 45",
+    "email": "ayan.mukhametov@student.university.edu",
+    "group_id": 1,
+    "active": true
+  },
+  {
+    "student_id": 1004,
+    "first_name": "Kamila",
+    "last_name": "Yessenova",
+    "birth_date": "2003-03-23",
+    "phone": "+7 775 384 29 37",
+    "email": "kamila.yessenova@student.university.edu",
+    "group_id": 2,
+    "active": true
+  },
+  {
+    "student_id": 1005,
+    "first_name": "Nursultan",
+    "last_name": "Abdrakhmanov",
+    "birth_date": "2002-02-03",
+    "phone": "+7 771 467 54 87",
+    "email": "nursultan.abdrakhmanov@student.university.edu",
+    "group_id": 2,
+    "active": true
+  }
+]

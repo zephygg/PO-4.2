@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+  <student>
+    <student_id>1001</student_id>
+    <first_name>Alikhan</first_name>
+    <last_name>Zhaksylykov</last_name>
+    <birth_date>2003-01-24</birth_date>
+    <phone>+7 753 328 27 23</phone>
+    <email>alikhan.zhaksylykov@student.university.edu</email>
+    <group_id>1</group_id>
+    <active>true</active>
+  </student>
+  <student>
+    <student_id>1002</student_id>
+    <first_name>Dinara</first_name>
+    <last_name>Sultanova</last_name>
+    <birth_date>2003-10-14</birth_date>
+    <phone>+7 700 195 37 39</phone>
+    <email>dinara.sultanova@student.university.edu</email>
+    <group_id>1</group_id>
+    <active>true</active>
+  </student>
+  <student>
+    <student_id>1003</student_id>
+    <first_name>Ayan</first_name>
+    <last_name>Mukhametov</last_name>
+    <birth_date>2003-09-07</birth_date>
+    <phone>+7 773 559 85 45</phone>
+    <email>ayan.mukhametov@student.university.edu</email>
+    <group_id>1</group_id>
+    <active>true</active>
+  </student>
+  <student>
+    <student_id>1004</student_id>
+    <first_name>Kamila</first_name>
+    <last_name>Yessenova</last_name>
+    <birth_date>2003-03-23</birth_date>
+    <phone>+7 775 384 29 37</phone>
+    <email>kamila.yessenova@student.university.edu</email>
+    <group_id>2</group_id>
+    <active>true</active>
+  </student>
+  <student>
+    <student_id>1005</student_id>
+    <first_name>Nursultan</first_name>
+    <last_name>Abdrakhmanov</last_name>
+    <birth_date>2002-02-03</birth_date>
+    <phone>+7 771 467 54 87</phone>
+    <email>nursultan.abdrakhmanov@student.university.edu</email>
+    <group_id>2</group_id>
+    <active>true</active>
+  </student>
+</students>
