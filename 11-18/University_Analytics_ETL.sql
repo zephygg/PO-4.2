@@ -158,21 +158,21 @@ CREATE TABLE "Group_Performance_Summary" (
   "high_grades_count" INTEGER,
   "pass_rate_pct" REAL
 );
-INSERT INTO "Group_Performance_Summary" VALUES(13,'ENV-23','Environmental Science',3,3,86.33,78,95,8.5,0,2,100.0);
-INSERT INTO "Group_Performance_Summary" VALUES(4,'PHYS-22','Physics',3,3,83.33,60,98,20.43,0,2,100.0);
-INSERT INTO "Group_Performance_Summary" VALUES(12,'MECH-22','Mechanical Engineering',3,6,83.17,52,100,20.99,1,4,100.0);
-INSERT INTO "Group_Performance_Summary" VALUES(5,'CHEM-23','Chemistry',3,3,82.33,75,88,6.66,0,1,100.0);
-INSERT INTO "Group_Performance_Summary" VALUES(11,'PET-21','Petroleum Engineering',3,6,80.83,56,96,14.51,1,2,100.0);
-INSERT INTO "Group_Performance_Summary" VALUES(15,'PE-23','Physical Education',3,3,80.0,70,100,17.32,0,1,100.0);
-INSERT INTO "Group_Performance_Summary" VALUES(7,'MGMT-22','Management',3,3,77.67,61,98,18.77,0,1,100.0);
-INSERT INTO "Group_Performance_Summary" VALUES(1,'CS-21','Computer Science',3,6,76.83,64,100,13.3,0,1,100.0);
-INSERT INTO "Group_Performance_Summary" VALUES(6,'ECON-21','Economics',3,6,72.83,56,98,14.96,1,1,100.0);
-INSERT INTO "Group_Performance_Summary" VALUES(3,'MATH-22','Mathematics',3,3,70.33,42,95,26.69,1,1,66.7);
-INSERT INTO "Group_Performance_Summary" VALUES(10,'HIST-22','Philosophy and History',3,3,69.67,68,72,2.08,0,0,100.0);
-INSERT INTO "Group_Performance_Summary" VALUES(2,'IS-21','Information Systems',3,6,69.5,58,78,7.74,1,0,100.0);
-INSERT INTO "Group_Performance_Summary" VALUES(9,'LANG-21','Foreign Languages',3,3,67.67,50,98,26.39,2,1,100.0);
-INSERT INTO "Group_Performance_Summary" VALUES(8,'LAW-23','Law',3,3,64.67,47,76,15.5,1,0,66.7);
-INSERT INTO "Group_Performance_Summary" VALUES(14,'EE-21','Electrical Engineering',3,3,64.67,38,90,26.03,1,1,66.7);
+INSERT INTO "Group_Performance_Summary" VALUES(13,'SW-3-25','Environmental Science',3,3,86.33,78,95,8.5,0,2,100.0);
+INSERT INTO "Group_Performance_Summary" VALUES(4,'MECH-1-24','Physics',3,3,83.33,60,98,20.43,0,2,100.0);
+INSERT INTO "Group_Performance_Summary" VALUES(12,'SP-2-24','Mechanical Engineering',3,6,83.17,52,100,20.99,1,4,100.0);
+INSERT INTO "Group_Performance_Summary" VALUES(5,'CTP-1-25','Chemistry',3,3,82.33,75,88,6.66,0,1,100.0);
+INSERT INTO "Group_Performance_Summary" VALUES(11,'CTP-2-23','Petroleum Engineering',3,6,80.83,56,96,14.51,1,2,100.0);
+INSERT INTO "Group_Performance_Summary" VALUES(15,'PFO-3-26','Physical Education',3,3,80.0,70,100,17.32,0,1,100.0);
+INSERT INTO "Group_Performance_Summary" VALUES(7,'SW-2-24','Management',3,3,77.67,61,98,18.77,0,1,100.0);
+INSERT INTO "Group_Performance_Summary" VALUES(1,'SW-1-23','Computer Science',3,6,76.83,64,100,13.3,0,1,100.0);
+INSERT INTO "Group_Performance_Summary" VALUES(6,'SP-1-23','Economics',3,6,72.83,56,98,14.96,1,1,100.0);
+INSERT INTO "Group_Performance_Summary" VALUES(3,'PFO-1-24','Mathematics',3,3,70.33,42,95,26.69,1,1,66.7);
+INSERT INTO "Group_Performance_Summary" VALUES(10,'MECH-2-24','Philosophy and History',3,3,69.67,68,72,2.08,0,0,100.0);
+INSERT INTO "Group_Performance_Summary" VALUES(2,'AAC-1-23','Information Systems',3,6,69.5,58,78,7.74,1,0,100.0);
+INSERT INTO "Group_Performance_Summary" VALUES(9,'PFO-2-23','Foreign Languages',3,3,67.67,50,98,26.39,2,1,100.0);
+INSERT INTO "Group_Performance_Summary" VALUES(8,'AAC-2-25','Law',3,3,64.67,47,76,15.5,1,0,66.7);
+INSERT INTO "Group_Performance_Summary" VALUES(14,'AAC-3-26','Electrical Engineering',3,3,64.67,38,90,26.03,1,1,66.7);
 CREATE TABLE "Groups" (
 "group_id" INTEGER,
   "group_name" TEXT,
@@ -180,21 +180,21 @@ CREATE TABLE "Groups" (
   "admission_year" INTEGER,
   "curator_id" INTEGER
 );
-INSERT INTO "Groups" VALUES(1,'CS-21',1,2021,1);
-INSERT INTO "Groups" VALUES(2,'IS-21',2,2021,2);
-INSERT INTO "Groups" VALUES(3,'MATH-22',3,2022,3);
-INSERT INTO "Groups" VALUES(4,'PHYS-22',4,2022,4);
-INSERT INTO "Groups" VALUES(5,'CHEM-23',5,2023,5);
-INSERT INTO "Groups" VALUES(6,'ECON-21',6,2021,6);
-INSERT INTO "Groups" VALUES(7,'MGMT-22',7,2022,7);
-INSERT INTO "Groups" VALUES(8,'LAW-23',8,2023,8);
-INSERT INTO "Groups" VALUES(9,'LANG-21',9,2021,9);
-INSERT INTO "Groups" VALUES(10,'HIST-22',10,2022,10);
-INSERT INTO "Groups" VALUES(11,'PET-21',11,2021,11);
-INSERT INTO "Groups" VALUES(12,'MECH-22',12,2022,12);
-INSERT INTO "Groups" VALUES(13,'ENV-23',13,2023,13);
-INSERT INTO "Groups" VALUES(14,'EE-21',14,2021,14);
-INSERT INTO "Groups" VALUES(15,'PE-23',15,2023,15);
+INSERT INTO "Groups" VALUES(1,'SW-1-23',1,2023,1);
+INSERT INTO "Groups" VALUES(2,'AAC-1-23',2,2023,2);
+INSERT INTO "Groups" VALUES(3,'PFO-1-24',3,2024,3);
+INSERT INTO "Groups" VALUES(4,'MECH-1-24',4,2024,4);
+INSERT INTO "Groups" VALUES(5,'CTP-1-25',5,2025,5);
+INSERT INTO "Groups" VALUES(6,'SP-1-23',6,2023,6);
+INSERT INTO "Groups" VALUES(7,'SW-2-24',7,2024,7);
+INSERT INTO "Groups" VALUES(8,'AAC-2-25',8,2025,8);
+INSERT INTO "Groups" VALUES(9,'PFO-2-23',9,2023,9);
+INSERT INTO "Groups" VALUES(10,'MECH-2-24',10,2024,10);
+INSERT INTO "Groups" VALUES(11,'CTP-2-23',11,2023,11);
+INSERT INTO "Groups" VALUES(12,'SP-2-24',12,2024,12);
+INSERT INTO "Groups" VALUES(13,'SW-3-25',13,2025,13);
+INSERT INTO "Groups" VALUES(14,'AAC-3-26',14,2026,14);
+INSERT INTO "Groups" VALUES(15,'PFO-3-26',15,2026,15);
 CREATE TABLE "Student_Analytics_Summary" (
 "student_id" INTEGER,
   "first_name" TEXT,
@@ -215,51 +215,51 @@ CREATE TABLE "Student_Analytics_Summary" (
   "failed_exams" INTEGER,
   "performance_tier" TEXT
 );
-INSERT INTO "Student_Analytics_Summary" VALUES(1001,'Alikhan','Zhaksylykov','2003-01-24','+7 (753) 328-27-23','alikhan.zhaksylykov@student.university.edu',1,'CS-21',1,'Alikhan Zhaksylykov',23,2,72.0,2.0,64,80,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1002,'Dinara','Sultanova','2003-10-14','+7 (700) 195-37-39','dinara.sultanova@student.university.edu',1,'CS-21',1,'Dinara Sultanova',23,2,90.0,3.5,80,100,0,'High');
-INSERT INTO "Student_Analytics_Summary" VALUES(1003,'Ayan','Mukhametov','2003-09-07','+7 (773) 559-85-45','ayan.mukhametov@student.university.edu',1,'CS-21',1,'Ayan Mukhametov',23,2,68.5,1.5,65,72,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1004,'Kamila','Yessenova','2003-03-23','+7 (775) 384-29-37','kamila.yessenova@student.university.edu',2,'IS-21',1,'Kamila Yessenova',23,2,75.0,2.0,72,78,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1005,'Nursultan','Abdrakhmanov','2002-02-03','+7 (771) 467-54-87','nursultan.abdrakhmanov@student.university.edu',2,'IS-21',1,'Nursultan Abdrakhmanov',24,2,65.5,1.25,58,73,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1006,'Zarina','Kenzhebayeva','2002-01-24','+7 (778) 227-58-20','zarina.kenzhebayeva@student.university.edu',2,'IS-21',1,'Zarina Kenzhebayeva',24,2,68.0,1.5,62,74,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1007,'Rustem','Tokayev','2003-11-20','+7 (759) 296-18-15','rustem.tokayev@student.university.edu',3,'MATH-22',1,'Rustem Tokayev',23,1,42.0,0.0,42,42,1,'Low');
-INSERT INTO "Student_Analytics_Summary" VALUES(1008,'Aselya','Bakirova','2004-05-03','+7 (711) 489-45-68','aselya.bakirova@student.university.edu',3,'MATH-22',1,'Aselya Bakirova',22,1,95.0,4.0,95,95,0,'High');
-INSERT INTO "Student_Analytics_Summary" VALUES(1009,'Maksim','Ivanov','2003-03-12','+7 (753) 786-44-99','maksim.ivanov@student.university.edu',3,'MATH-22',1,'Maksim Ivanov',23,1,74.0,2.0,74,74,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1010,'Anara','Smagulova','2004-10-21','+7 (718) 846-41-30','anara.smagulova@student.university.edu',4,'PHYS-22',1,'Anara Smagulova',22,1,92.0,4.0,92,92,0,'High');
-INSERT INTO "Student_Analytics_Summary" VALUES(1011,'Yerbol','Nurgaliyev','2003-07-09','+7 (715) 963-17-39','yerbol.nurgaliyev@student.university.edu',4,'PHYS-22',1,'Yerbol Nurgaliyev',23,1,98.0,4.0,98,98,0,'High');
-INSERT INTO "Student_Analytics_Summary" VALUES(1012,'Dilnaz','Ryskulova','2004-06-13','+7 (751) 316-82-50','dilnaz.ryskulova@student.university.edu',4,'PHYS-22',1,'Dilnaz Ryskulova',22,1,60.0,1.0,60,60,0,'Low');
-INSERT INTO "Student_Analytics_Summary" VALUES(1013,'Timur','Beisenov','2005-11-16','+7 (777) 246-43-27','timur.beisenov@student.university.edu',5,'CHEM-23',1,'Timur Beisenov',21,1,88.0,3.0,88,88,0,'High');
-INSERT INTO "Student_Analytics_Summary" VALUES(1014,'Alina','Kuanyshova','2005-12-18','+7 (759) 538-84-61','alina.kuanyshova@student.university.edu',5,'CHEM-23',0,'Alina Kuanyshova',21,1,84.0,3.0,84,84,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1015,'Sanzhar','Kaliyev','2004-04-05','+7 (771) 873-16-24','sanzhar.kaliyev@student.university.edu',5,'CHEM-23',1,'Sanzhar Kaliyev',22,1,75.0,2.0,75,75,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1016,'Madina','Aitbayeva','2003-11-06','+7 (779) 165-59-58','madina.aitbayeva@student.university.edu',6,'ECON-21',1,'Madina Aitbayeva',23,2,70.0,1.5,63,77,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1017,'Arman','Zhunusov','2002-09-09','+7 (701) 798-78-44','arman.zhunusov@student.university.edu',6,'ECON-21',1,'Arman Zhunusov',24,2,88.0,3.0,78,98,0,'High');
-INSERT INTO "Student_Analytics_Summary" VALUES(1018,'Viktoriya','Sokolova','2002-02-10','+7 (772) 564-10-43','viktoriya.sokolova@student.university.edu',6,'ECON-21',1,'Viktoriya Sokolova',24,2,60.5,0.75,56,65,0,'Low');
-INSERT INTO "Student_Analytics_Summary" VALUES(1019,'Bekzat','Dauletov','2004-09-04','+7 (758) 723-35-29','bekzat.dauletov@student.university.edu',7,'MGMT-22',1,'Bekzat Dauletov',22,1,74.0,2.0,74,74,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1020,'Laura','Orazbayeva','2003-03-18','+7 (709) 431-72-12','laura.orazbayeva@student.university.edu',7,'MGMT-22',1,'Laura Orazbayeva',23,1,98.0,4.0,98,98,0,'High');
-INSERT INTO "Student_Analytics_Summary" VALUES(1021,'Daulet','Mamyrov','2004-06-27','+7 (753) 159-40-82','daulet.mamyrov@student.university.edu',7,'MGMT-22',1,'Daulet Mamyrov',22,1,61.0,1.0,61,61,0,'Low');
-INSERT INTO "Student_Analytics_Summary" VALUES(1022,'Aruzhan','Tleuova','2005-02-24','+7 (771) 878-78-26','aruzhan.tleuova@student.university.edu',8,'LAW-23',1,'Aruzhan Tleuova',21,1,71.0,2.0,71,71,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1023,'Kirill','Morozov','2005-11-16','+7 (714) 640-87-64','kirill.morozov@student.university.edu',8,'LAW-23',1,'Kirill Morozov',21,1,47.0,0.0,47,47,1,'Low');
-INSERT INTO "Student_Analytics_Summary" VALUES(1024,'Meruyert','Akhmetova','2005-09-25',NULL,'meruyert.akhmetova@student.university.edu',8,'LAW-23',1,'Meruyert Akhmetova',21,1,76.0,2.0,76,76,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1025,'Olzhas','Shaimerdenov','2002-08-17','+7 (771) 353-38-18','olzhas.shaimerdenov@student.university.edu',9,'LANG-21',1,'Olzhas Shaimerdenov',24,1,98.0,4.0,98,98,0,'High');
-INSERT INTO "Student_Analytics_Summary" VALUES(1026,'Assel','Zhakupova','2002-01-19','+7 (719) 325-10-19','assel.zhakupova@student.university.edu',9,'LANG-21',1,'Assel Zhakupova',24,1,55.0,0.5,55,55,0,'Low');
-INSERT INTO "Student_Analytics_Summary" VALUES(1027,'Nikita','Volkov','2003-04-03','+7 (705) 172-75-40','nikita.volkov@student.university.edu',9,'LANG-21',1,'Nikita Volkov',23,1,50.0,0.5,50,50,0,'Low');
-INSERT INTO "Student_Analytics_Summary" VALUES(1028,'Gaukhar','Amanzholova','2003-11-16','+7 (718) 235-83-83','gaukhar.amanzholova@student.university.edu',10,'HIST-22',1,'Gaukhar Amanzholova',23,1,68.0,1.0,68,68,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1029,'Alibek','Kasenov','2003-04-26','+7 (776) 294-22-22','alibek.kasenov@student.university.edu',10,'HIST-22',1,'Alibek Kasenov',23,1,69.0,1.0,69,69,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1030,'Karina','Nazarova','2003-06-14','+7 (777) 984-16-96','karina.nazarova@student.university.edu',10,'HIST-22',1,'Karina Nazarova',23,1,72.0,2.0,72,72,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1031,'Adilet','Suleimenov','2003-01-13','+7 (751) 354-34-34','adilet.suleimenov@student.university.edu',11,'PET-21',1,'Adilet Suleimenov',23,2,88.0,3.5,84,92,0,'High');
-INSERT INTO "Student_Analytics_Summary" VALUES(1032,'Yelena','Kim','2002-03-14','+7 (714) 573-41-19','yelena.kim@student.university.edu',11,'PET-21',1,'Yelena Kim',24,2,70.0,1.75,56,84,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1033,'Zhandos','Rakhimov','2002-09-04','+7 (708) 956-11-21','zhandos.rakhimov@student.university.edu',11,'PET-21',1,'Zhandos Rakhimov',24,2,84.5,3.0,73,96,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1034,'Balnur','Seitkaliyeva','2004-03-14','+7 (777) 318-61-17','balnur.seitkaliyeva@student.university.edu',12,'MECH-22',1,'Balnur Seitkaliyeva',22,2,80.5,2.5,61,100,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1035,'Artur','Mirzoyev','2004-07-01','+7 (774) 902-68-46','artur.mirzoyev@student.university.edu',12,'MECH-22',1,'Artur Mirzoyev',22,2,96.5,4.0,95,98,0,'High');
-INSERT INTO "Student_Analytics_Summary" VALUES(1036,'Sabina','Utepova','2003-12-24','+7 (772) 294-47-37','sabina.utepova@student.university.edu',12,'MECH-22',1,'Sabina Utepova',23,2,72.5,2.25,52,93,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1037,'Miras','Kurmanov','2005-10-24','+7 (705) 158-16-84','miras.kurmanov@student.university.edu',13,'ENV-23',1,'Miras Kurmanov',21,1,78.0,2.0,78,78,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1038,'Togzhan','Omarova','2004-09-28','+7 (710) 620-20-33','togzhan.omarova@student.university.edu',13,'ENV-23',1,'Togzhan Omarova',22,1,86.0,3.0,86,86,0,'High');
-INSERT INTO "Student_Analytics_Summary" VALUES(1039,'Denis','Petrov','2005-10-03','+7 (716) 222-82-41','denis.petrov@student.university.edu',13,'ENV-23',0,'Denis Petrov',21,1,95.0,4.0,95,95,0,'High');
-INSERT INTO "Student_Analytics_Summary" VALUES(1040,'Aigul','Khamitova','2003-10-03','+7 (779) 678-76-50','aigul.khamitova@student.university.edu',14,'EE-21',1,'Aigul Khamitova',23,1,90.0,4.0,90,90,0,'High');
-INSERT INTO "Student_Analytics_Summary" VALUES(1041,'Nurbol','Syzdykov','2002-04-22','+7 (753) 371-60-26','nurbol.syzdykov@student.university.edu',14,'EE-21',1,'Nurbol Syzdykov',24,1,38.0,0.0,38,38,1,'Low');
-INSERT INTO "Student_Analytics_Summary" VALUES(1042,'Zhanel','Bekmukhanova','2002-08-11','+7 (700) 569-89-82','zhanel.bekmukhanova@student.university.edu',14,'EE-21',1,'Zhanel Bekmukhanova',24,1,66.0,1.0,66,66,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1043,'Ilyas','Abilov','2005-02-18','+7 (718) 371-26-54','ilyas.abilov@student.university.edu',15,'PE-23',1,'Ilyas Abilov',21,1,70.0,2.0,70,70,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1044,'Saltanat','Dzhaksybekova','2005-04-12','+7 (752) 548-79-48','saltanat.dzhaksybekova@student.university.edu',15,'PE-23',1,'Saltanat Dzhaksybekova',21,1,70.0,2.0,70,70,0,'Medium');
-INSERT INTO "Student_Analytics_Summary" VALUES(1045,'Yerasyl','Tashenov','2005-11-27','+7 (751) 999-27-43','yerasyl.tashenov@student.university.edu',15,'PE-23',1,'Yerasyl Tashenov',21,1,100.0,4.0,100,100,0,'High');
+INSERT INTO "Student_Analytics_Summary" VALUES(1001,'Alikhan','Zhaksylykov','2003-01-24','+7 (753) 328-27-23','alikhan.zhaksylykov@student.university.edu',1,'SW-1-23',1,'Alikhan Zhaksylykov',23,2,72.0,2.0,64,80,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1002,'Dinara','Sultanova','2003-10-14','+7 (700) 195-37-39','dinara.sultanova@student.university.edu',1,'SW-1-23',1,'Dinara Sultanova',23,2,90.0,3.5,80,100,0,'High');
+INSERT INTO "Student_Analytics_Summary" VALUES(1003,'Ayan','Mukhametov','2003-09-07','+7 (773) 559-85-45','ayan.mukhametov@student.university.edu',1,'SW-1-23',1,'Ayan Mukhametov',23,2,68.5,1.5,65,72,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1004,'Kamila','Yessenova','2003-03-23','+7 (775) 384-29-37','kamila.yessenova@student.university.edu',2,'AAC-1-23',1,'Kamila Yessenova',23,2,75.0,2.0,72,78,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1005,'Nursultan','Abdrakhmanov','2002-02-03','+7 (771) 467-54-87','nursultan.abdrakhmanov@student.university.edu',2,'AAC-1-23',1,'Nursultan Abdrakhmanov',24,2,65.5,1.25,58,73,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1006,'Zarina','Kenzhebayeva','2002-01-24','+7 (778) 227-58-20','zarina.kenzhebayeva@student.university.edu',2,'AAC-1-23',1,'Zarina Kenzhebayeva',24,2,68.0,1.5,62,74,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1007,'Rustem','Tokayev','2003-11-20','+7 (759) 296-18-15','rustem.tokayev@student.university.edu',3,'PFO-1-24',1,'Rustem Tokayev',23,1,42.0,0.0,42,42,1,'Low');
+INSERT INTO "Student_Analytics_Summary" VALUES(1008,'Aselya','Bakirova','2004-05-03','+7 (711) 489-45-68','aselya.bakirova@student.university.edu',3,'PFO-1-24',1,'Aselya Bakirova',22,1,95.0,4.0,95,95,0,'High');
+INSERT INTO "Student_Analytics_Summary" VALUES(1009,'Maksim','Ivanov','2003-03-12','+7 (753) 786-44-99','maksim.ivanov@student.university.edu',3,'PFO-1-24',1,'Maksim Ivanov',23,1,74.0,2.0,74,74,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1010,'Anara','Smagulova','2004-10-21','+7 (718) 846-41-30','anara.smagulova@student.university.edu',4,'MECH-1-24',1,'Anara Smagulova',22,1,92.0,4.0,92,92,0,'High');
+INSERT INTO "Student_Analytics_Summary" VALUES(1011,'Yerbol','Nurgaliyev','2003-07-09','+7 (715) 963-17-39','yerbol.nurgaliyev@student.university.edu',4,'MECH-1-24',1,'Yerbol Nurgaliyev',23,1,98.0,4.0,98,98,0,'High');
+INSERT INTO "Student_Analytics_Summary" VALUES(1012,'Dilnaz','Ryskulova','2004-06-13','+7 (751) 316-82-50','dilnaz.ryskulova@student.university.edu',4,'MECH-1-24',1,'Dilnaz Ryskulova',22,1,60.0,1.0,60,60,0,'Low');
+INSERT INTO "Student_Analytics_Summary" VALUES(1013,'Timur','Beisenov','2005-11-16','+7 (777) 246-43-27','timur.beisenov@student.university.edu',5,'CTP-1-25',1,'Timur Beisenov',21,1,88.0,3.0,88,88,0,'High');
+INSERT INTO "Student_Analytics_Summary" VALUES(1014,'Alina','Kuanyshova','2005-12-18','+7 (759) 538-84-61','alina.kuanyshova@student.university.edu',5,'CTP-1-25',0,'Alina Kuanyshova',21,1,84.0,3.0,84,84,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1015,'Sanzhar','Kaliyev','2004-04-05','+7 (771) 873-16-24','sanzhar.kaliyev@student.university.edu',5,'CTP-1-25',1,'Sanzhar Kaliyev',22,1,75.0,2.0,75,75,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1016,'Madina','Aitbayeva','2003-11-06','+7 (779) 165-59-58','madina.aitbayeva@student.university.edu',6,'SP-1-23',1,'Madina Aitbayeva',23,2,70.0,1.5,63,77,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1017,'Arman','Zhunusov','2002-09-09','+7 (701) 798-78-44','arman.zhunusov@student.university.edu',6,'SP-1-23',1,'Arman Zhunusov',24,2,88.0,3.0,78,98,0,'High');
+INSERT INTO "Student_Analytics_Summary" VALUES(1018,'Viktoriya','Sokolova','2002-02-10','+7 (772) 564-10-43','viktoriya.sokolova@student.university.edu',6,'SP-1-23',1,'Viktoriya Sokolova',24,2,60.5,0.75,56,65,0,'Low');
+INSERT INTO "Student_Analytics_Summary" VALUES(1019,'Bekzat','Dauletov','2004-09-04','+7 (758) 723-35-29','bekzat.dauletov@student.university.edu',7,'SW-2-24',1,'Bekzat Dauletov',22,1,74.0,2.0,74,74,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1020,'Laura','Orazbayeva','2003-03-18','+7 (709) 431-72-12','laura.orazbayeva@student.university.edu',7,'SW-2-24',1,'Laura Orazbayeva',23,1,98.0,4.0,98,98,0,'High');
+INSERT INTO "Student_Analytics_Summary" VALUES(1021,'Daulet','Mamyrov','2004-06-27','+7 (753) 159-40-82','daulet.mamyrov@student.university.edu',7,'SW-2-24',1,'Daulet Mamyrov',22,1,61.0,1.0,61,61,0,'Low');
+INSERT INTO "Student_Analytics_Summary" VALUES(1022,'Aruzhan','Tleuova','2005-02-24','+7 (771) 878-78-26','aruzhan.tleuova@student.university.edu',8,'AAC-2-25',1,'Aruzhan Tleuova',21,1,71.0,2.0,71,71,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1023,'Kirill','Morozov','2005-11-16','+7 (714) 640-87-64','kirill.morozov@student.university.edu',8,'AAC-2-25',1,'Kirill Morozov',21,1,47.0,0.0,47,47,1,'Low');
+INSERT INTO "Student_Analytics_Summary" VALUES(1024,'Meruyert','Akhmetova','2005-09-25',NULL,'meruyert.akhmetova@student.university.edu',8,'AAC-2-25',1,'Meruyert Akhmetova',21,1,76.0,2.0,76,76,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1025,'Olzhas','Shaimerdenov','2002-08-17','+7 (771) 353-38-18','olzhas.shaimerdenov@student.university.edu',9,'PFO-2-23',1,'Olzhas Shaimerdenov',24,1,98.0,4.0,98,98,0,'High');
+INSERT INTO "Student_Analytics_Summary" VALUES(1026,'Assel','Zhakupova','2002-01-19','+7 (719) 325-10-19','assel.zhakupova@student.university.edu',9,'PFO-2-23',1,'Assel Zhakupova',24,1,55.0,0.5,55,55,0,'Low');
+INSERT INTO "Student_Analytics_Summary" VALUES(1027,'Nikita','Volkov','2003-04-03','+7 (705) 172-75-40','nikita.volkov@student.university.edu',9,'PFO-2-23',1,'Nikita Volkov',23,1,50.0,0.5,50,50,0,'Low');
+INSERT INTO "Student_Analytics_Summary" VALUES(1028,'Gaukhar','Amanzholova','2003-11-16','+7 (718) 235-83-83','gaukhar.amanzholova@student.university.edu',10,'MECH-2-24',1,'Gaukhar Amanzholova',23,1,68.0,1.0,68,68,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1029,'Alibek','Kasenov','2003-04-26','+7 (776) 294-22-22','alibek.kasenov@student.university.edu',10,'MECH-2-24',1,'Alibek Kasenov',23,1,69.0,1.0,69,69,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1030,'Karina','Nazarova','2003-06-14','+7 (777) 984-16-96','karina.nazarova@student.university.edu',10,'MECH-2-24',1,'Karina Nazarova',23,1,72.0,2.0,72,72,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1031,'Adilet','Suleimenov','2003-01-13','+7 (751) 354-34-34','adilet.suleimenov@student.university.edu',11,'CTP-2-23',1,'Adilet Suleimenov',23,2,88.0,3.5,84,92,0,'High');
+INSERT INTO "Student_Analytics_Summary" VALUES(1032,'Yelena','Kim','2002-03-14','+7 (714) 573-41-19','yelena.kim@student.university.edu',11,'CTP-2-23',1,'Yelena Kim',24,2,70.0,1.75,56,84,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1033,'Zhandos','Rakhimov','2002-09-04','+7 (708) 956-11-21','zhandos.rakhimov@student.university.edu',11,'CTP-2-23',1,'Zhandos Rakhimov',24,2,84.5,3.0,73,96,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1034,'Balnur','Seitkaliyeva','2004-03-14','+7 (777) 318-61-17','balnur.seitkaliyeva@student.university.edu',12,'SP-2-24',1,'Balnur Seitkaliyeva',22,2,80.5,2.5,61,100,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1035,'Artur','Mirzoyev','2004-07-01','+7 (774) 902-68-46','artur.mirzoyev@student.university.edu',12,'SP-2-24',1,'Artur Mirzoyev',22,2,96.5,4.0,95,98,0,'High');
+INSERT INTO "Student_Analytics_Summary" VALUES(1036,'Sabina','Utepova','2003-12-24','+7 (772) 294-47-37','sabina.utepova@student.university.edu',12,'SP-2-24',1,'Sabina Utepova',23,2,72.5,2.25,52,93,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1037,'Miras','Kurmanov','2005-10-24','+7 (705) 158-16-84','miras.kurmanov@student.university.edu',13,'SW-3-25',1,'Miras Kurmanov',21,1,78.0,2.0,78,78,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1038,'Togzhan','Omarova','2004-09-28','+7 (710) 620-20-33','togzhan.omarova@student.university.edu',13,'SW-3-25',1,'Togzhan Omarova',22,1,86.0,3.0,86,86,0,'High');
+INSERT INTO "Student_Analytics_Summary" VALUES(1039,'Denis','Petrov','2005-10-03','+7 (716) 222-82-41','denis.petrov@student.university.edu',13,'SW-3-25',0,'Denis Petrov',21,1,95.0,4.0,95,95,0,'High');
+INSERT INTO "Student_Analytics_Summary" VALUES(1040,'Aigul','Khamitova','2003-10-03','+7 (779) 678-76-50','aigul.khamitova@student.university.edu',14,'AAC-3-26',1,'Aigul Khamitova',23,1,90.0,4.0,90,90,0,'High');
+INSERT INTO "Student_Analytics_Summary" VALUES(1041,'Nurbol','Syzdykov','2002-04-22','+7 (753) 371-60-26','nurbol.syzdykov@student.university.edu',14,'AAC-3-26',1,'Nurbol Syzdykov',24,1,38.0,0.0,38,38,1,'Low');
+INSERT INTO "Student_Analytics_Summary" VALUES(1042,'Zhanel','Bekmukhanova','2002-08-11','+7 (700) 569-89-82','zhanel.bekmukhanova@student.university.edu',14,'AAC-3-26',1,'Zhanel Bekmukhanova',24,1,66.0,1.0,66,66,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1043,'Ilyas','Abilov','2005-02-18','+7 (718) 371-26-54','ilyas.abilov@student.university.edu',15,'PFO-3-26',1,'Ilyas Abilov',21,1,70.0,2.0,70,70,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1044,'Saltanat','Dzhaksybekova','2005-04-12','+7 (752) 548-79-48','saltanat.dzhaksybekova@student.university.edu',15,'PFO-3-26',1,'Saltanat Dzhaksybekova',21,1,70.0,2.0,70,70,0,'Medium');
+INSERT INTO "Student_Analytics_Summary" VALUES(1045,'Yerasyl','Tashenov','2005-11-27','+7 (751) 999-27-43','yerasyl.tashenov@student.university.edu',15,'PFO-3-26',1,'Yerasyl Tashenov',21,1,100.0,4.0,100,100,0,'High');
 CREATE TABLE "Students_Cleaned" (
 "student_id" INTEGER,
   "first_name" TEXT,
@@ -273,51 +273,51 @@ CREATE TABLE "Students_Cleaned" (
   "full_name" TEXT,
   "age_2026" INTEGER
 );
-INSERT INTO "Students_Cleaned" VALUES(1001,'Alikhan','Zhaksylykov','2003-01-24','+7 (753) 328-27-23','alikhan.zhaksylykov@student.university.edu',1,'CS-21',1,'Alikhan Zhaksylykov',23);
-INSERT INTO "Students_Cleaned" VALUES(1002,'Dinara','Sultanova','2003-10-14','+7 (700) 195-37-39','dinara.sultanova@student.university.edu',1,'CS-21',1,'Dinara Sultanova',23);
-INSERT INTO "Students_Cleaned" VALUES(1003,'Ayan','Mukhametov','2003-09-07','+7 (773) 559-85-45','ayan.mukhametov@student.university.edu',1,'CS-21',1,'Ayan Mukhametov',23);
-INSERT INTO "Students_Cleaned" VALUES(1004,'Kamila','Yessenova','2003-03-23','+7 (775) 384-29-37','kamila.yessenova@student.university.edu',2,'IS-21',1,'Kamila Yessenova',23);
-INSERT INTO "Students_Cleaned" VALUES(1005,'Nursultan','Abdrakhmanov','2002-02-03','+7 (771) 467-54-87','nursultan.abdrakhmanov@student.university.edu',2,'IS-21',1,'Nursultan Abdrakhmanov',24);
-INSERT INTO "Students_Cleaned" VALUES(1006,'Zarina','Kenzhebayeva','2002-01-24','+7 (778) 227-58-20','zarina.kenzhebayeva@student.university.edu',2,'IS-21',1,'Zarina Kenzhebayeva',24);
-INSERT INTO "Students_Cleaned" VALUES(1007,'Rustem','Tokayev','2003-11-20','+7 (759) 296-18-15','rustem.tokayev@student.university.edu',3,'MATH-22',1,'Rustem Tokayev',23);
-INSERT INTO "Students_Cleaned" VALUES(1008,'Aselya','Bakirova','2004-05-03','+7 (711) 489-45-68','aselya.bakirova@student.university.edu',3,'MATH-22',1,'Aselya Bakirova',22);
-INSERT INTO "Students_Cleaned" VALUES(1009,'Maksim','Ivanov','2003-03-12','+7 (753) 786-44-99','maksim.ivanov@student.university.edu',3,'MATH-22',1,'Maksim Ivanov',23);
-INSERT INTO "Students_Cleaned" VALUES(1010,'Anara','Smagulova','2004-10-21','+7 (718) 846-41-30','anara.smagulova@student.university.edu',4,'PHYS-22',1,'Anara Smagulova',22);
-INSERT INTO "Students_Cleaned" VALUES(1011,'Yerbol','Nurgaliyev','2003-07-09','+7 (715) 963-17-39','yerbol.nurgaliyev@student.university.edu',4,'PHYS-22',1,'Yerbol Nurgaliyev',23);
-INSERT INTO "Students_Cleaned" VALUES(1012,'Dilnaz','Ryskulova','2004-06-13','+7 (751) 316-82-50','dilnaz.ryskulova@student.university.edu',4,'PHYS-22',1,'Dilnaz Ryskulova',22);
-INSERT INTO "Students_Cleaned" VALUES(1013,'Timur','Beisenov','2005-11-16','+7 (777) 246-43-27','timur.beisenov@student.university.edu',5,'CHEM-23',1,'Timur Beisenov',21);
-INSERT INTO "Students_Cleaned" VALUES(1014,'Alina','Kuanyshova','2005-12-18','+7 (759) 538-84-61','alina.kuanyshova@student.university.edu',5,'CHEM-23',0,'Alina Kuanyshova',21);
-INSERT INTO "Students_Cleaned" VALUES(1015,'Sanzhar','Kaliyev','2004-04-05','+7 (771) 873-16-24','sanzhar.kaliyev@student.university.edu',5,'CHEM-23',1,'Sanzhar Kaliyev',22);
-INSERT INTO "Students_Cleaned" VALUES(1016,'Madina','Aitbayeva','2003-11-06','+7 (779) 165-59-58','madina.aitbayeva@student.university.edu',6,'ECON-21',1,'Madina Aitbayeva',23);
-INSERT INTO "Students_Cleaned" VALUES(1017,'Arman','Zhunusov','2002-09-09','+7 (701) 798-78-44','arman.zhunusov@student.university.edu',6,'ECON-21',1,'Arman Zhunusov',24);
-INSERT INTO "Students_Cleaned" VALUES(1018,'Viktoriya','Sokolova','2002-02-10','+7 (772) 564-10-43','viktoriya.sokolova@student.university.edu',6,'ECON-21',1,'Viktoriya Sokolova',24);
-INSERT INTO "Students_Cleaned" VALUES(1019,'Bekzat','Dauletov','2004-09-04','+7 (758) 723-35-29','bekzat.dauletov@student.university.edu',7,'MGMT-22',1,'Bekzat Dauletov',22);
-INSERT INTO "Students_Cleaned" VALUES(1020,'Laura','Orazbayeva','2003-03-18','+7 (709) 431-72-12','laura.orazbayeva@student.university.edu',7,'MGMT-22',1,'Laura Orazbayeva',23);
-INSERT INTO "Students_Cleaned" VALUES(1021,'Daulet','Mamyrov','2004-06-27','+7 (753) 159-40-82','daulet.mamyrov@student.university.edu',7,'MGMT-22',1,'Daulet Mamyrov',22);
-INSERT INTO "Students_Cleaned" VALUES(1022,'Aruzhan','Tleuova','2005-02-24','+7 (771) 878-78-26','aruzhan.tleuova@student.university.edu',8,'LAW-23',1,'Aruzhan Tleuova',21);
-INSERT INTO "Students_Cleaned" VALUES(1023,'Kirill','Morozov','2005-11-16','+7 (714) 640-87-64','kirill.morozov@student.university.edu',8,'LAW-23',1,'Kirill Morozov',21);
-INSERT INTO "Students_Cleaned" VALUES(1024,'Meruyert','Akhmetova','2005-09-25',NULL,'meruyert.akhmetova@student.university.edu',8,'LAW-23',1,'Meruyert Akhmetova',21);
-INSERT INTO "Students_Cleaned" VALUES(1025,'Olzhas','Shaimerdenov','2002-08-17','+7 (771) 353-38-18','olzhas.shaimerdenov@student.university.edu',9,'LANG-21',1,'Olzhas Shaimerdenov',24);
-INSERT INTO "Students_Cleaned" VALUES(1026,'Assel','Zhakupova','2002-01-19','+7 (719) 325-10-19','assel.zhakupova@student.university.edu',9,'LANG-21',1,'Assel Zhakupova',24);
-INSERT INTO "Students_Cleaned" VALUES(1027,'Nikita','Volkov','2003-04-03','+7 (705) 172-75-40','nikita.volkov@student.university.edu',9,'LANG-21',1,'Nikita Volkov',23);
-INSERT INTO "Students_Cleaned" VALUES(1028,'Gaukhar','Amanzholova','2003-11-16','+7 (718) 235-83-83','gaukhar.amanzholova@student.university.edu',10,'HIST-22',1,'Gaukhar Amanzholova',23);
-INSERT INTO "Students_Cleaned" VALUES(1029,'Alibek','Kasenov','2003-04-26','+7 (776) 294-22-22','alibek.kasenov@student.university.edu',10,'HIST-22',1,'Alibek Kasenov',23);
-INSERT INTO "Students_Cleaned" VALUES(1030,'Karina','Nazarova','2003-06-14','+7 (777) 984-16-96','karina.nazarova@student.university.edu',10,'HIST-22',1,'Karina Nazarova',23);
-INSERT INTO "Students_Cleaned" VALUES(1031,'Adilet','Suleimenov','2003-01-13','+7 (751) 354-34-34','adilet.suleimenov@student.university.edu',11,'PET-21',1,'Adilet Suleimenov',23);
-INSERT INTO "Students_Cleaned" VALUES(1032,'Yelena','Kim','2002-03-14','+7 (714) 573-41-19','yelena.kim@student.university.edu',11,'PET-21',1,'Yelena Kim',24);
-INSERT INTO "Students_Cleaned" VALUES(1033,'Zhandos','Rakhimov','2002-09-04','+7 (708) 956-11-21','zhandos.rakhimov@student.university.edu',11,'PET-21',1,'Zhandos Rakhimov',24);
-INSERT INTO "Students_Cleaned" VALUES(1034,'Balnur','Seitkaliyeva','2004-03-14','+7 (777) 318-61-17','balnur.seitkaliyeva@student.university.edu',12,'MECH-22',1,'Balnur Seitkaliyeva',22);
-INSERT INTO "Students_Cleaned" VALUES(1035,'Artur','Mirzoyev','2004-07-01','+7 (774) 902-68-46','artur.mirzoyev@student.university.edu',12,'MECH-22',1,'Artur Mirzoyev',22);
-INSERT INTO "Students_Cleaned" VALUES(1036,'Sabina','Utepova','2003-12-24','+7 (772) 294-47-37','sabina.utepova@student.university.edu',12,'MECH-22',1,'Sabina Utepova',23);
-INSERT INTO "Students_Cleaned" VALUES(1037,'Miras','Kurmanov','2005-10-24','+7 (705) 158-16-84','miras.kurmanov@student.university.edu',13,'ENV-23',1,'Miras Kurmanov',21);
-INSERT INTO "Students_Cleaned" VALUES(1038,'Togzhan','Omarova','2004-09-28','+7 (710) 620-20-33','togzhan.omarova@student.university.edu',13,'ENV-23',1,'Togzhan Omarova',22);
-INSERT INTO "Students_Cleaned" VALUES(1039,'Denis','Petrov','2005-10-03','+7 (716) 222-82-41','denis.petrov@student.university.edu',13,'ENV-23',0,'Denis Petrov',21);
-INSERT INTO "Students_Cleaned" VALUES(1040,'Aigul','Khamitova','2003-10-03','+7 (779) 678-76-50','aigul.khamitova@student.university.edu',14,'EE-21',1,'Aigul Khamitova',23);
-INSERT INTO "Students_Cleaned" VALUES(1041,'Nurbol','Syzdykov','2002-04-22','+7 (753) 371-60-26','nurbol.syzdykov@student.university.edu',14,'EE-21',1,'Nurbol Syzdykov',24);
-INSERT INTO "Students_Cleaned" VALUES(1042,'Zhanel','Bekmukhanova','2002-08-11','+7 (700) 569-89-82','zhanel.bekmukhanova@student.university.edu',14,'EE-21',1,'Zhanel Bekmukhanova',24);
-INSERT INTO "Students_Cleaned" VALUES(1043,'Ilyas','Abilov','2005-02-18','+7 (718) 371-26-54','ilyas.abilov@student.university.edu',15,'PE-23',1,'Ilyas Abilov',21);
-INSERT INTO "Students_Cleaned" VALUES(1044,'Saltanat','Dzhaksybekova','2005-04-12','+7 (752) 548-79-48','saltanat.dzhaksybekova@student.university.edu',15,'PE-23',1,'Saltanat Dzhaksybekova',21);
-INSERT INTO "Students_Cleaned" VALUES(1045,'Yerasyl','Tashenov','2005-11-27','+7 (751) 999-27-43','yerasyl.tashenov@student.university.edu',15,'PE-23',1,'Yerasyl Tashenov',21);
+INSERT INTO "Students_Cleaned" VALUES(1001,'Alikhan','Zhaksylykov','2003-01-24','+7 (753) 328-27-23','alikhan.zhaksylykov@student.university.edu',1,'SW-1-23',1,'Alikhan Zhaksylykov',23);
+INSERT INTO "Students_Cleaned" VALUES(1002,'Dinara','Sultanova','2003-10-14','+7 (700) 195-37-39','dinara.sultanova@student.university.edu',1,'SW-1-23',1,'Dinara Sultanova',23);
+INSERT INTO "Students_Cleaned" VALUES(1003,'Ayan','Mukhametov','2003-09-07','+7 (773) 559-85-45','ayan.mukhametov@student.university.edu',1,'SW-1-23',1,'Ayan Mukhametov',23);
+INSERT INTO "Students_Cleaned" VALUES(1004,'Kamila','Yessenova','2003-03-23','+7 (775) 384-29-37','kamila.yessenova@student.university.edu',2,'AAC-1-23',1,'Kamila Yessenova',23);
+INSERT INTO "Students_Cleaned" VALUES(1005,'Nursultan','Abdrakhmanov','2002-02-03','+7 (771) 467-54-87','nursultan.abdrakhmanov@student.university.edu',2,'AAC-1-23',1,'Nursultan Abdrakhmanov',24);
+INSERT INTO "Students_Cleaned" VALUES(1006,'Zarina','Kenzhebayeva','2002-01-24','+7 (778) 227-58-20','zarina.kenzhebayeva@student.university.edu',2,'AAC-1-23',1,'Zarina Kenzhebayeva',24);
+INSERT INTO "Students_Cleaned" VALUES(1007,'Rustem','Tokayev','2003-11-20','+7 (759) 296-18-15','rustem.tokayev@student.university.edu',3,'PFO-1-24',1,'Rustem Tokayev',23);
+INSERT INTO "Students_Cleaned" VALUES(1008,'Aselya','Bakirova','2004-05-03','+7 (711) 489-45-68','aselya.bakirova@student.university.edu',3,'PFO-1-24',1,'Aselya Bakirova',22);
+INSERT INTO "Students_Cleaned" VALUES(1009,'Maksim','Ivanov','2003-03-12','+7 (753) 786-44-99','maksim.ivanov@student.university.edu',3,'PFO-1-24',1,'Maksim Ivanov',23);
+INSERT INTO "Students_Cleaned" VALUES(1010,'Anara','Smagulova','2004-10-21','+7 (718) 846-41-30','anara.smagulova@student.university.edu',4,'MECH-1-24',1,'Anara Smagulova',22);
+INSERT INTO "Students_Cleaned" VALUES(1011,'Yerbol','Nurgaliyev','2003-07-09','+7 (715) 963-17-39','yerbol.nurgaliyev@student.university.edu',4,'MECH-1-24',1,'Yerbol Nurgaliyev',23);
+INSERT INTO "Students_Cleaned" VALUES(1012,'Dilnaz','Ryskulova','2004-06-13','+7 (751) 316-82-50','dilnaz.ryskulova@student.university.edu',4,'MECH-1-24',1,'Dilnaz Ryskulova',22);
+INSERT INTO "Students_Cleaned" VALUES(1013,'Timur','Beisenov','2005-11-16','+7 (777) 246-43-27','timur.beisenov@student.university.edu',5,'CTP-1-25',1,'Timur Beisenov',21);
+INSERT INTO "Students_Cleaned" VALUES(1014,'Alina','Kuanyshova','2005-12-18','+7 (759) 538-84-61','alina.kuanyshova@student.university.edu',5,'CTP-1-25',0,'Alina Kuanyshova',21);
+INSERT INTO "Students_Cleaned" VALUES(1015,'Sanzhar','Kaliyev','2004-04-05','+7 (771) 873-16-24','sanzhar.kaliyev@student.university.edu',5,'CTP-1-25',1,'Sanzhar Kaliyev',22);
+INSERT INTO "Students_Cleaned" VALUES(1016,'Madina','Aitbayeva','2003-11-06','+7 (779) 165-59-58','madina.aitbayeva@student.university.edu',6,'SP-1-23',1,'Madina Aitbayeva',23);
+INSERT INTO "Students_Cleaned" VALUES(1017,'Arman','Zhunusov','2002-09-09','+7 (701) 798-78-44','arman.zhunusov@student.university.edu',6,'SP-1-23',1,'Arman Zhunusov',24);
+INSERT INTO "Students_Cleaned" VALUES(1018,'Viktoriya','Sokolova','2002-02-10','+7 (772) 564-10-43','viktoriya.sokolova@student.university.edu',6,'SP-1-23',1,'Viktoriya Sokolova',24);
+INSERT INTO "Students_Cleaned" VALUES(1019,'Bekzat','Dauletov','2004-09-04','+7 (758) 723-35-29','bekzat.dauletov@student.university.edu',7,'SW-2-24',1,'Bekzat Dauletov',22);
+INSERT INTO "Students_Cleaned" VALUES(1020,'Laura','Orazbayeva','2003-03-18','+7 (709) 431-72-12','laura.orazbayeva@student.university.edu',7,'SW-2-24',1,'Laura Orazbayeva',23);
+INSERT INTO "Students_Cleaned" VALUES(1021,'Daulet','Mamyrov','2004-06-27','+7 (753) 159-40-82','daulet.mamyrov@student.university.edu',7,'SW-2-24',1,'Daulet Mamyrov',22);
+INSERT INTO "Students_Cleaned" VALUES(1022,'Aruzhan','Tleuova','2005-02-24','+7 (771) 878-78-26','aruzhan.tleuova@student.university.edu',8,'AAC-2-25',1,'Aruzhan Tleuova',21);
+INSERT INTO "Students_Cleaned" VALUES(1023,'Kirill','Morozov','2005-11-16','+7 (714) 640-87-64','kirill.morozov@student.university.edu',8,'AAC-2-25',1,'Kirill Morozov',21);
+INSERT INTO "Students_Cleaned" VALUES(1024,'Meruyert','Akhmetova','2005-09-25',NULL,'meruyert.akhmetova@student.university.edu',8,'AAC-2-25',1,'Meruyert Akhmetova',21);
+INSERT INTO "Students_Cleaned" VALUES(1025,'Olzhas','Shaimerdenov','2002-08-17','+7 (771) 353-38-18','olzhas.shaimerdenov@student.university.edu',9,'PFO-2-23',1,'Olzhas Shaimerdenov',24);
+INSERT INTO "Students_Cleaned" VALUES(1026,'Assel','Zhakupova','2002-01-19','+7 (719) 325-10-19','assel.zhakupova@student.university.edu',9,'PFO-2-23',1,'Assel Zhakupova',24);
+INSERT INTO "Students_Cleaned" VALUES(1027,'Nikita','Volkov','2003-04-03','+7 (705) 172-75-40','nikita.volkov@student.university.edu',9,'PFO-2-23',1,'Nikita Volkov',23);
+INSERT INTO "Students_Cleaned" VALUES(1028,'Gaukhar','Amanzholova','2003-11-16','+7 (718) 235-83-83','gaukhar.amanzholova@student.university.edu',10,'MECH-2-24',1,'Gaukhar Amanzholova',23);
+INSERT INTO "Students_Cleaned" VALUES(1029,'Alibek','Kasenov','2003-04-26','+7 (776) 294-22-22','alibek.kasenov@student.university.edu',10,'MECH-2-24',1,'Alibek Kasenov',23);
+INSERT INTO "Students_Cleaned" VALUES(1030,'Karina','Nazarova','2003-06-14','+7 (777) 984-16-96','karina.nazarova@student.university.edu',10,'MECH-2-24',1,'Karina Nazarova',23);
+INSERT INTO "Students_Cleaned" VALUES(1031,'Adilet','Suleimenov','2003-01-13','+7 (751) 354-34-34','adilet.suleimenov@student.university.edu',11,'CTP-2-23',1,'Adilet Suleimenov',23);
+INSERT INTO "Students_Cleaned" VALUES(1032,'Yelena','Kim','2002-03-14','+7 (714) 573-41-19','yelena.kim@student.university.edu',11,'CTP-2-23',1,'Yelena Kim',24);
+INSERT INTO "Students_Cleaned" VALUES(1033,'Zhandos','Rakhimov','2002-09-04','+7 (708) 956-11-21','zhandos.rakhimov@student.university.edu',11,'CTP-2-23',1,'Zhandos Rakhimov',24);
+INSERT INTO "Students_Cleaned" VALUES(1034,'Balnur','Seitkaliyeva','2004-03-14','+7 (777) 318-61-17','balnur.seitkaliyeva@student.university.edu',12,'SP-2-24',1,'Balnur Seitkaliyeva',22);
+INSERT INTO "Students_Cleaned" VALUES(1035,'Artur','Mirzoyev','2004-07-01','+7 (774) 902-68-46','artur.mirzoyev@student.university.edu',12,'SP-2-24',1,'Artur Mirzoyev',22);
+INSERT INTO "Students_Cleaned" VALUES(1036,'Sabina','Utepova','2003-12-24','+7 (772) 294-47-37','sabina.utepova@student.university.edu',12,'SP-2-24',1,'Sabina Utepova',23);
+INSERT INTO "Students_Cleaned" VALUES(1037,'Miras','Kurmanov','2005-10-24','+7 (705) 158-16-84','miras.kurmanov@student.university.edu',13,'SW-3-25',1,'Miras Kurmanov',21);
+INSERT INTO "Students_Cleaned" VALUES(1038,'Togzhan','Omarova','2004-09-28','+7 (710) 620-20-33','togzhan.omarova@student.university.edu',13,'SW-3-25',1,'Togzhan Omarova',22);
+INSERT INTO "Students_Cleaned" VALUES(1039,'Denis','Petrov','2005-10-03','+7 (716) 222-82-41','denis.petrov@student.university.edu',13,'SW-3-25',0,'Denis Petrov',21);
+INSERT INTO "Students_Cleaned" VALUES(1040,'Aigul','Khamitova','2003-10-03','+7 (779) 678-76-50','aigul.khamitova@student.university.edu',14,'AAC-3-26',1,'Aigul Khamitova',23);
+INSERT INTO "Students_Cleaned" VALUES(1041,'Nurbol','Syzdykov','2002-04-22','+7 (753) 371-60-26','nurbol.syzdykov@student.university.edu',14,'AAC-3-26',1,'Nurbol Syzdykov',24);
+INSERT INTO "Students_Cleaned" VALUES(1042,'Zhanel','Bekmukhanova','2002-08-11','+7 (700) 569-89-82','zhanel.bekmukhanova@student.university.edu',14,'AAC-3-26',1,'Zhanel Bekmukhanova',24);
+INSERT INTO "Students_Cleaned" VALUES(1043,'Ilyas','Abilov','2005-02-18','+7 (718) 371-26-54','ilyas.abilov@student.university.edu',15,'PFO-3-26',1,'Ilyas Abilov',21);
+INSERT INTO "Students_Cleaned" VALUES(1044,'Saltanat','Dzhaksybekova','2005-04-12','+7 (752) 548-79-48','saltanat.dzhaksybekova@student.university.edu',15,'PFO-3-26',1,'Saltanat Dzhaksybekova',21);
+INSERT INTO "Students_Cleaned" VALUES(1045,'Yerasyl','Tashenov','2005-11-27','+7 (751) 999-27-43','yerasyl.tashenov@student.university.edu',15,'PFO-3-26',1,'Yerasyl Tashenov',21);
 CREATE TABLE "Subjects" (
 "subject_id" INTEGER,
   "subject_name" TEXT,
@@ -325,21 +325,21 @@ CREATE TABLE "Subjects" (
   "credits" INTEGER,
   "total_hours" INTEGER
 );
-INSERT INTO "Subjects" VALUES(1,'Programming Fundamentals',1,5,150);
-INSERT INTO "Subjects" VALUES(2,'Database Systems',2,5,150);
-INSERT INTO "Subjects" VALUES(3,'Calculus',3,6,180);
-INSERT INTO "Subjects" VALUES(4,'General Physics',4,5,150);
-INSERT INTO "Subjects" VALUES(5,'Organic Chemistry',5,5,150);
-INSERT INTO "Subjects" VALUES(6,'Microeconomics',6,4,120);
-INSERT INTO "Subjects" VALUES(7,'Principles of Management',7,4,120);
-INSERT INTO "Subjects" VALUES(8,'Civil Law',8,4,120);
-INSERT INTO "Subjects" VALUES(9,'Academic English',9,3,90);
-INSERT INTO "Subjects" VALUES(10,'History of Kazakhstan',10,3,90);
-INSERT INTO "Subjects" VALUES(11,'Reservoir Engineering',11,6,180);
-INSERT INTO "Subjects" VALUES(12,'Engineering Mechanics',12,5,150);
-INSERT INTO "Subjects" VALUES(13,'Ecology',13,3,90);
-INSERT INTO "Subjects" VALUES(14,'Electrical Circuits',14,5,150);
-INSERT INTO "Subjects" VALUES(15,'Physical Education',15,2,60);
+INSERT INTO "Subjects" VALUES(1,'PO 1.1',1,5,150);
+INSERT INTO "Subjects" VALUES(2,'PO 1.2',2,5,150);
+INSERT INTO "Subjects" VALUES(3,'RO 1.5',3,6,180);
+INSERT INTO "Subjects" VALUES(4,'PO 2.1',4,5,150);
+INSERT INTO "Subjects" VALUES(5,'RO 2.3',5,5,150);
+INSERT INTO "Subjects" VALUES(6,'PO 2.4',6,4,120);
+INSERT INTO "Subjects" VALUES(7,'RO 3.1',7,4,120);
+INSERT INTO "Subjects" VALUES(8,'PO 3.2',8,4,120);
+INSERT INTO "Subjects" VALUES(9,'RO 3.5',9,3,90);
+INSERT INTO "Subjects" VALUES(10,'PO 4.1',10,3,90);
+INSERT INTO "Subjects" VALUES(11,'PO 4.2',11,6,180);
+INSERT INTO "Subjects" VALUES(12,'RO 4.4',12,5,150);
+INSERT INTO "Subjects" VALUES(13,'PO 5.1',13,3,90);
+INSERT INTO "Subjects" VALUES(14,'RO 5.2',14,5,150);
+INSERT INTO "Subjects" VALUES(15,'RO 5.5',15,2,60);
 CREATE TABLE "Teachers" (
 "teacher_id" INTEGER,
   "first_name" TEXT,
